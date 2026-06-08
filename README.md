@@ -186,9 +186,25 @@ pip install -r requirements.txt
 
 Bağımlılıklar: `pandas`, `numpy`, `scikit-learn`, `joblib`, `xgboost`, `requests`.
 
+Dashboard için ek bağımlılıklar: `streamlit`, `plotly`.
+
 ---
 
 ## Kullanım
+
+### Dashboard
+
+Hazır modellerle etkileşimli tahmin arayüzünü başlatmak için:
+
+```bash
+pip install -r requirements.txt
+streamlit run dashboard.py
+```
+
+Dashboard üzerinden günlük, haftalık veya aylık tahmin üretilebilir; sonuçlar KPI
+kartları, grafikler, model yönlendirme açıklamaları, tablo ve CSV indirme seçeneğiyle
+gösterilir. Bu arayüz model eğitimi veya EPİAŞ veri çekme işlemi yapmaz; mevcut
+`models/` klasöründeki eğitilmiş modelleri kullanır.
 
 ### 1. Veri çekme
 
